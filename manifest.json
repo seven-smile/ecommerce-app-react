@@ -1,0 +1,9 @@
+{
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "lang": "en",
+  "name": "shopping_app",
+  "short_name": "shopping_app",
+  "start_url": "/?utm_source=web_app_manifest",
+  "orientation": "portrait"
+}
